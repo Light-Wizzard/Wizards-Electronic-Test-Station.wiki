@@ -5,4 +5,5 @@ and an Index below for each subject, I will try to run a spell checker, but migh
 so take each page for what it is.
 
 [Help](https://github.com/Light-Wizzard/Wizards-Electronic-Test-Station/wiki/Help)
+[Test Station](https://github.com/Light-Wizzard/Wizards-Electronic-Test-Station/wiki/Test-Station)
 
